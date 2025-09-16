@@ -1,0 +1,16 @@
+ticket_text,label
+"I forgot my password, how to reset it?",PasswordReset
+How to reset my password?,PasswordReset
+I can't remember my password,PasswordReset
+Reset password link not working,PasswordReset
+"I can't log in, as password is incorrect.",LoginIssue
+Unable to login to my account,LoginIssue
+My credentials are rejected,LoginIssue
+"Password rejected, cannot log in",LoginIssue
+How to see leave balance?,LeaveBalance
+Where can I check my leave balance,LeaveBalance
+How do I view my leave balance in portal?,LeaveBalance
+Show my leave balance,LeaveBalance
+"Forgot credentials, need help logging in",LoginIssue
+I didn't get a password reset email,PasswordReset
+Where is the leave balance page?,LeaveBalance
