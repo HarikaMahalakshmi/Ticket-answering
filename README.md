@@ -21,3 +21,6 @@ python train.py
 
 ## 2) Run Streamlit demo (local)
 streamlit run streamlit_app.py
+
+## PUBLIC Link to app: https://ticketanswering.streamlit.app/
+-Deployed on streamlit cloud
